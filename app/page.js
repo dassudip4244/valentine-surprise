@@ -52,7 +52,7 @@ export default function Home() {
 
       {/* Background Video */}
       <video autoPlay loop muted className="bgVideo">
-        <source src="/background.mp4" type="video/mp4" />
+        <source src="/background.mov" type="video/mov" />
       </video>
 
       {/* Romantic Music */}
